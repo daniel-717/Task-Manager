@@ -28,7 +28,7 @@ export default function App() {
             />
             <Route path="*" element={<Navigate to="/tasks" replace />} />
           </Routes>
-          {/* <ToastContainer position="top-right" autoClose={2500} /> */}
+          <ToastContainer position="top-right" autoClose={2500} />
         </div>
       </AuthProvider>
     </BrowserRouter>
